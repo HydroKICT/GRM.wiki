@@ -42,7 +42,7 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 * GRM model, sample data, manual, source code   
   https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion 에서 다운로드
 
-### QGIS-GRM
+### GUI S/W (QGIS-GRM)
 - GRM 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_GRM 에서 다운로드
 
